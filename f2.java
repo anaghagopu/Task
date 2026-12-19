@@ -6,6 +6,6 @@ public class Demo_4 {
 		double r = 12;
 		double area = 3.14 * r * r;
 
-		System.out.println("Area= " + area);
+		System.out.println("Area = " + area);
 	}
 }
